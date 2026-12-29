@@ -295,10 +295,10 @@
     var quizzes = (m ? m.quizzes.length : 0) + (f ? f.quizzes.length : 0);
     var foot = m && f
       ? '총 ' + terms + '개 개념 · ' + quizzes + '문제 은행 + 매 라운드 상황 판단 중심으로 실시간 생성 · 틀린 문제는 이 기기에 저장됩니다'
-      : '총 82개 개념 · 164문제 은행 + 매 라운드 상황 판단 중심으로 실시간 생성 · 틀린 문제는 이 기기에 저장됩니다';
+      : '총 84개 개념 · 168문제 은행 + 매 라운드 상황 판단 중심으로 실시간 생성 · 틀린 문제는 이 기기에 저장됩니다';
 
     return '<section class="home">' +
-      '<p class="eyebrow">2026-11-17 ~ 12-28 · 마케팅 8회차 · 투자·재테크 7회차</p>' +
+      '<p class="eyebrow">2026-11-17 ~ 12-29 · 마케팅 8회차 · 투자·재테크 8회차</p>' +
       '<h1 class="home-title">학습 노트 &amp; 실전 퀴즈</h1>' +
       '<p class="home-lead">마케팅 실무와 투자·재테크는 섞이지 않게 나눠 두었어요. 볼 과목을 고르면 개념 리스트와 실전 퀴즈가 따로 열립니다.</p>' +
       '<ul class="domain-list">' + domainRowHTML('marketing') + domainRowHTML('finance') + '</ul>' +
